@@ -1,6 +1,6 @@
 # elastic-particles API docs
 
-[[ElasticQuery|ElasticQuery]]
+[[ElasticQuery|API-ElasticQuery]]
 
 
 [[Aggregations|Aggregations]]
