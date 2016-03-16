@@ -2,11 +2,8 @@
 
 [[ElasticQuery|API-ElasticQuery]]
 
+[[Aggregations|API-Aggregations]]
 
-[[Aggregations|Aggregations]]
+[[Filters|API-Filters]]
 
-[[Aggregations|Aggregations]]
-
-[[Filters|Filters]]
-
-[[Queries|Queries]]
+[[Queries|API-Queries]]
