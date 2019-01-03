@@ -2,8 +2,10 @@
 
 * [BoolQuery](#BoolQuery)
     * [.setBoost(boostFactor)](#BoolQuery+setBoost)
+* [ExistsQuery](#ExistsQuery)
+    * [new ExistsQuery(fieldName)](#new_ExistsQuery_new)
 * [MatchQuery](#MatchQuery)
-    * [new MatchQuery(field, query)](#new_MatchQuery_new)
+    * [new MatchQuery(field, query, operator)](#new_MatchQuery_new)
 * [MultiMatchQuery](#MultiMatchQuery)
     * [new MultiMatchQuery(query, fields)](#new_MultiMatchQuery_new)
     * [.setType(type)](#MultiMatchQuery+setType)
@@ -23,8 +25,7 @@
 <a name="BoolQuery"></a>
 
 ## BoolQuery
-ElasticSearch boolean query.
-[http://www.elastic.co/guide/en/elasticsearch/reference/1.x/query-dsl-bool-query.html](http://www.elastic.co/guide/en/elasticsearch/reference/1.x/query-dsl-bool-query.html)
+ElasticSearch boolean query.[http://www.elastic.co/guide/en/elasticsearch/reference/1.x/query-dsl-bool-query.html](http://www.elastic.co/guide/en/elasticsearch/reference/1.x/query-dsl-bool-query.html)
 
 **Kind**: global class  
 <a name="BoolQuery+setBoost"></a>
@@ -38,6 +39,20 @@ Set query boost.
 | --- | --- | --- |
 | boostFactor | <code>number</code> | Number, string representation                             of number, or undefined to unset. |
 
+<a name="ExistsQuery"></a>
+
+## ExistsQuery
+Elastic Exists query
+
+**Kind**: global class  
+<a name="new_ExistsQuery_new"></a>
+
+### new ExistsQuery(fieldName)
+
+| Param | Type | Description |
+| --- | --- | --- |
+| fieldName | <code>string</code> | Name of Field that must exist. |
+
 <a name="MatchQuery"></a>
 
 ## MatchQuery
@@ -46,18 +61,18 @@ Elastic Match query
 **Kind**: global class  
 <a name="new_MatchQuery_new"></a>
 
-### new MatchQuery(field, query)
+### new MatchQuery(field, query, operator)
 
 | Param | Type | Description |
 | --- | --- | --- |
 | field | <code>string</code> | Field to match against. |
-| query | <code>string</code> | Query to match againt. |
+| query | <code>string</code> | Query to match against. |
+| operator | <code>string</code> | (optional) Operator to apply in match query. |
 
 <a name="MultiMatchQuery"></a>
 
 ## MultiMatchQuery
-Elastic match query allowing multiple fields.
-[http://www.elastic.co/guide/en/elasticsearch/reference/1.x/query-dsl-multi-match-query.html](http://www.elastic.co/guide/en/elasticsearch/reference/1.x/query-dsl-multi-match-query.html)
+Elastic match query allowing multiple fields.[http://www.elastic.co/guide/en/elasticsearch/reference/1.x/query-dsl-multi-match-query.html](http://www.elastic.co/guide/en/elasticsearch/reference/1.x/query-dsl-multi-match-query.html)
 
 **Kind**: global class  
 
@@ -213,3 +228,4 @@ Elastic Term query for not analyzed fields.
 | --- | --- | --- |
 | field | <code>string</code> | Field to match against. |
 | query | <code>string</code> | Query to match against. |
+
